@@ -15,7 +15,7 @@ async function main() {
 for (const locale of locales) {
   const home = await getPage(`/${locale}`);
   assert.ok(home.includes(`<html lang="${languageTags[locale]}"`));
-  assert.equal((home.match(/class="project-card"/g) ?? []).length, 11);
+  assert.equal((home.match(/class="project-card"/g) ?? []).length, 12);
   assert.ok(home.includes(escape(copy[locale].categories.tools)));
   assert.ok(home.includes(copy[locale].placeholder));
   assert.ok(!/href="#"/.test(home));

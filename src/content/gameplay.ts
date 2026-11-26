@@ -34,6 +34,11 @@ export const gameplay: Record<Locale, Record<string, Steps>> = {
       { title: "Build your garage", description: "Spend earnings on cars, fuel and repairs. A dealership changes the available vehicle, while its equipment determines which jobs you can take. Fuel consumption and damage make a trip a resource decision as well as a route." },
       { title: "Make the city your playground", description: "Travel between cities through transport hubs, change time and season or explore with other players on a configured server. There is no single final race: money, garage and progress persist, letting you choose what to do next." },
     ],
+    chomperfly: [
+      { title: "Join a room", description: "Enter a name, join a room from the lobby or create one: pick the fruit, the player limit, how many bots and a target of 300, 500 or 1000 points." },
+      { title: "Gnaw to grow", description: "On the skin the worm crawls like an inchworm; the left mouse button takes it inside to tunnel. It grows only while gnawing flesh: a tunnel as long as the fruit’s diameter adds 50% to its size." },
+      { title: "Grow wings", description: "Head-butt a rival in the side to stun it for five seconds. The first worm to reach the target sprouts wings and flies away; then a new round starts and everyone is small again." },
+    ],
   },
   ru: {
     "star-elite": [
@@ -66,6 +71,11 @@ export const gameplay: Record<Locale, Record<string, Steps>> = {
       { title: "Собрать гараж", description: "Заработанное тратится на машины, топливо и ремонт. Автосалон открывает другой транспорт, а его оборудование определяет доступную работу. Расход топлива и повреждения делают поездку ещё и выбором ресурсов." },
       { title: "Найти свой сценарий", description: "Путешествуйте между городами через транспортные узлы, меняйте время и сезон или ездите с другими игроками на настроенном сервере. Единственной финальной гонки нет: деньги, гараж и прогресс сохраняются, а следующую цель выбираете вы." },
     ],
+    chomperfly: [
+      { title: "Зайти в комнату", description: "Введите имя, войдите в комнату из лобби или создайте свою: фрукт, максимум игроков, число ботов и цель — 300, 500 или 1000 очков." },
+      { title: "Грызть, чтобы расти", description: "По кожуре червяк ползёт как гусеница-землемер, левой кнопкой мыши вгрызается внутрь и прокладывает ход. Растёт он только пока грызёт мякоть: путь длиной в диаметр фрукта даёт +50% к размеру." },
+      { title: "Отрастить крылья", description: "Боднув соперника в бок, его можно оглушить на пять секунд. Первый, кто набрал цель, отращивает крылья и улетает; затем начинается новый раунд, и все снова маленькие." },
+    ],
   },
   pt: {
     "star-elite": [
@@ -97,6 +107,11 @@ export const gameplay: Record<Locale, Record<string, Steps>> = {
       { title: "Passear ou aceitar trabalho", description: "Escolha um local real e explore, ou aproxime-se de uma missão. Nas corridas siga os pontos de controlo antes dos rivais; na arena enfrente carros armados. Há entregas, caixas e trabalho de táxi, autocarro, ambulância, bombeiros e reboque." },
       { title: "Construir a garagem", description: "Gaste os ganhos em carros, combustível e reparações. O stand abre acesso a outro veículo e o equipamento define os trabalhos possíveis. Consumo e danos tornam cada viagem uma decisão de recursos." },
       { title: "Escolher o seu percurso", description: "Viaje entre cidades por terminais de transporte, mude hora e estação ou conduza com outros jogadores num servidor configurado. Não há uma corrida final única: dinheiro, garagem e progresso persistem, e a próxima meta é sua." },
+    ],
+    chomperfly: [
+      { title: "Entrar numa sala", description: "Escolha um nome, entre numa sala do lobby ou crie a sua: fruta, número máximo de jogadores, bots e meta de 300, 500 ou 1000 pontos." },
+      { title: "Roer para crescer", description: "Na casca a minhoca rasteja como uma lagarta; com o botão esquerdo entra na fruta e escava. Só cresce enquanto rói polpa: um túnel do comprimento do diâmetro da fruta dá +50% de tamanho." },
+      { title: "Ganhar asas", description: "Uma cabeçada de lado atordoa o rival durante cinco segundos. Quem atinge primeiro a meta ganha asas e voa; depois começa uma nova ronda e todos voltam a ser pequenos." },
     ],
   },
 };

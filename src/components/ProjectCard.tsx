@@ -13,6 +13,15 @@ export function ProjectCard({ project, index, locale }: { project: Project; inde
         <p className="card-tagline">{project.tagline}</p>
         <ul className="tech-tags" aria-label={copy[locale].technologies}>{project.tech.slice(0, 3).map((tech) => <li key={tech}>{tech}</li>)}</ul>
       </Link>
+      {project.links.length > 0 && (
+        <div className="card-links">
+          {project.links.map((link) => (
+            <a key={link.url} className="card-link" href={link.url} target="_blank" rel="noopener noreferrer">
+              {link.url.includes("github.com") ? copy[locale].repository : project.category === "games" ? copy[locale].play : copy[locale].live} <Arrow diagonal />
+            </a>
+          ))}
+        </div>
+      )}
     </article>
   );
 }

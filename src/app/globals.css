@@ -73,8 +73,8 @@ ul, ol { margin: 0; padding: 0; }
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 50px 26px; opacity: 1; transition: opacity 180ms ease; }
 .project-grid[data-fading="true"] { opacity: 0; transition-duration: 140ms; }
 .catalog[data-filter="tools"] .project-card:not([data-category="tools"]), .catalog[data-filter="data"] .project-card:not([data-category="data"]), .catalog[data-filter="games"] .project-card:not([data-category="games"]) { display: none; }
-.project-card { min-width: 0; }
-.project-card-link { display: block; height: 100%; }
+.project-card { min-width: 0; display: flex; flex-direction: column; }
+.project-card-link { display: block; flex: 1; }
 .project-placeholder, .project-cover { position: relative; aspect-ratio: 16 / 10; border: 1px solid #19211f12; border-radius: 3px; overflow: hidden; }
 .project-placeholder { display: flex; flex-direction: column; justify-content: space-between; padding: 23px; transition: transform .25s ease; }
 .project-cover img { width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
@@ -97,6 +97,7 @@ ul, ol { margin: 0; padding: 0; }
 .tone-moss { background: #c8cfb4; color: #425637; }
 .tone-stone { background: #c2cfcb; color: #35554d; }
 .tone-race { background: #e5d4c7; color: #7c432e; }
+.tone-fruit { background: #ecd9b5; color: #6e4a1f; }
 .card-heading { display: flex; align-items: baseline; gap: 12px; margin-top: 16px; }
 .project-number { color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
 .card-heading h3 { flex: 1; font-size: 25px; line-height: 1.2; letter-spacing: -1.1px; }
@@ -104,6 +105,9 @@ ul, ol { margin: 0; padding: 0; }
 .project-card-link:hover .card-heading > span:last-child { transform: translate(2px, -2px); }
 .card-tagline { margin-top: 12px; color: #485a50; font-size: 15px; line-height: 1.6; }
 .tech-tags { list-style: none; display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; }
+.card-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.card-link { display: inline-flex; gap: 10px; align-items: center; border: 1px solid #91a295; border-radius: 100px; padding: 6px 14px; font-size: 13px; color: var(--green); }
+.card-link:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .tech-tags li { border: 1px solid var(--line); border-radius: 100px; padding: 4px 9px; font-size: 11px; color: #45594c; line-height: 1.5; }
 .about-section { margin-top: 102px; padding-top: 30px; scroll-margin-top: 24px; }
 .large-copy { font-size: 20px; line-height: 1.65; color: #45554c; letter-spacing: -.2px; }

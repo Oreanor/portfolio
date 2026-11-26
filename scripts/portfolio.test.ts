@@ -4,18 +4,18 @@ import { projects, getProjects } from "../src/content/projects";
 import { projectTranslations } from "../src/content/project-translations";
 import { copy, locales, preferredLocale, localPath } from "../src/lib/i18n";
 
-test("all 11 projects have unique routes and the 3/2/6 category split", () => {
-  assert.equal(projects.length, 11);
-  assert.equal(new Set(projects.map((project) => project.slug)).size, 11);
-  assert.deepEqual(["tools", "data", "games"].map((category) => projects.filter((project) => project.category === category).length), [3, 2, 6]);
+test("all 12 projects have unique routes and the 3/2/7 category split", () => {
+  assert.equal(projects.length, 12);
+  assert.equal(new Set(projects.map((project) => project.slug)).size, 12);
+  assert.deepEqual(["tools", "data", "games"].map((category) => projects.filter((project) => project.category === category).length), [3, 2, 7]);
 });
 
-test("every locale has complete project copy and all six games have a player experience", () => {
+test("every locale has complete project copy and all seven games have a player experience", () => {
   for (const locale of locales) {
     if (locale !== "en") assert.deepEqual(Object.keys(projectTranslations[locale]).sort(), projects.map((project) => project.slug).sort());
     const localized = getProjects(locale);
-    assert.equal(localized.length, 11);
-    assert.equal(new Set(localized.map((project) => project.idea)).size, 11);
+    assert.equal(localized.length, 12);
+    assert.equal(new Set(localized.map((project) => project.idea)).size, 12);
     for (const project of localized) {
       for (const value of [project.kind, project.tagline, project.summary, project.idea, project.contribution, project.status]) assert.ok(value.trim().length > 10, `${locale}/${project.slug} has incomplete copy`);
       assert.ok(project.features.length >= 3);
