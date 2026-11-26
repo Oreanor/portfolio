@@ -148,7 +148,7 @@ export const projects: Project[] = [
     ],
     contribution: "I defined the flight and exploration direction, the scale-changing mechanic and the portal experience. I coordinated AI agents across simulation and interface work, testing how the mechanics behave together rather than treating the project as a rendering demo.",
     tech: ["TypeScript", "three.js", "React", "Vite", "Tauri", "Firebase"], media: [],
-    links: [{ label: "Try the game", url: "https://starelite-lemon.vercel.app/" }],
+    links: [{ label: "Try the game", url: "https://homeserver.tailfab33d.ts.net/star_elite/" }],
     status: "A browser version is available. Desktop packaging and optional services are documented in the project.",
     accent: "night", motif: "× 10⁶",
   },
