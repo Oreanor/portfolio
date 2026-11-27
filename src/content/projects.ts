@@ -150,7 +150,7 @@ export const projects: Project[] = [
       { title: "Treat online services as optional", description: "The browser and Tauri wrapper share the core experience. Optional Firebase networking is client-simulated; a dedicated authoritative simulation server is a future architectural goal." },
     ],
     contribution: "I defined the flight and exploration direction, the scale-changing mechanic and the portal experience. I coordinated AI agents across simulation and interface work, testing how the mechanics behave together rather than treating the project as a rendering demo.",
-    tech: ["TypeScript", "three.js", "React", "Vite", "Tauri", "Firebase"], media: [homeShot("star-elite", "Star Elite sign-in screen", "Start screen: sign in to the sandbox.")],
+    tech: ["TypeScript", "three.js", "React", "Vite", "Tauri", "Firebase"], media: [homeShot("star-elite", "Star Elite main menu", "Main menu: new game, continue, controls and settings.", [1918, 977])],
     links: [{ label: "Try the game", url: "https://homeserver.tailfab33d.ts.net/star_elite/" }],
     status: "A browser version is available. Desktop packaging and optional services are documented in the project.",
     accent: "night", motif: "× 10⁶",
