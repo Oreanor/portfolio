@@ -14,4 +14,5 @@ export function proxy(request: NextRequest) {
   return response;
 }
 
-export const config = { matcher: ["/", "/about", "/projects/:path*"] };
+// One segment only: /projects/{slug}/… are static media in public/, not pages.
+export const config = { matcher: ["/", "/about", "/projects/:slug"] };
