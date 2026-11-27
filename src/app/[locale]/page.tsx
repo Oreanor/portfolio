@@ -28,19 +28,34 @@ export default async function Home({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person).replace(/</g, "\\u003c") }} />
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-grid">
-          <div><h1 id="hero-title">{t.heroFirst}<br /><em>{t.heroSecond}</em></h1><p className="hero-description">{t.heroDescription}</p></div>
+          <div className="hero-main">
+            <p className="eyebrow hero-label">{t.introLabel}</p>
+            <h1 id="hero-title">{t.heroFirst}<br /><em>{t.heroSecond}</em></h1>
+            <p className="hero-description">{t.heroDescription}</p>
+          </div>
           <aside className="hero-aside">
             <dl className="hero-facts">{t.heroFacts.map((fact) => <div key={fact.label}><dt>{fact.label}</dt><dd>{fact.value}</dd></div>)}</dl>
             <SectionLink locale={locale} section="about" className="text-link">{t.about} <Arrow diagonal /></SectionLink>
           </aside>
         </div>
       </section>
+      <dl className="project-stats">
+        {[filters[0], ...filters.slice(1).sort((a, b) => b.count - a.count)].map((filter) => (
+          <div key={filter.id}>
+            <dt>{filter.id === "all" ? t.independentProjects : filter.label}</dt>
+            <dd>{String(filter.count).padStart(2, "0")}</dd>
+          </div>
+        ))}
+      </dl>
       <section id="work" className="work-section section-rule" aria-labelledby="work-title">
-        <div className="section-heading"><h2 id="work-title">{t.independent} <sup>({projects.length})</sup></h2></div>
+        <div className="section-heading">
+          <h2 id="work-title"><span className="section-number" aria-hidden="true">01</span>{t.independent}</h2>
+          <p className="section-note">{t.projectIndex} / {projects.length}</p>
+        </div>
         <ProjectCatalog filters={filters} locale={locale}>{projects.map((project, index) => <ProjectCard key={project.slug} project={project} index={index} locale={locale} />)}</ProjectCatalog>
       </section>
       <section id="about" className="about-section section-rule" aria-labelledby="about-title">
-        <div className="section-heading"><h2 id="about-title">{t.about}</h2></div>
+        <div className="section-heading"><h2 id="about-title"><span className="section-number" aria-hidden="true">02</span>{t.about}</h2></div>
         <div className="about-content">
           {aboutSections.map((section) => <section className="case-section" key={section.title}><h2>{section.title}</h2><div>{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div></section>)}
           <section className="case-section"><h2>{t.portfolio}</h2><div className="approach-list">{(["tools", "data", "games"] as const).map((category, index) => <p key={category}><strong>{t.categories[category]}</strong><span>{t.categoryDescriptions[index]}</span></p>)}<SectionLink locale={locale} section="work" className="text-link">{t.allCount} <Arrow /></SectionLink></div></section>

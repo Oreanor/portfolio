@@ -39,7 +39,7 @@ export default async function ProjectPage({ params }: Props) {
   return (
     <div className="container project-page">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, "\\u003c") }} />
-      <Link className="back-link" href={localPath(locale, "/#work")}>← {t.allProjects}</Link>
+      <Link className="back-link" href={localPath(locale, "/#work")}><span className="arrow-box" aria-hidden="true">←</span>{t.allProjects}</Link>
       <header className="project-intro"><div className="project-kicker"><p className="eyebrow">{category && t.categories[category.id]} / {project.kind}</p><span>{String(index + 1).padStart(2, "0")} / {projects.length}</span></div><h1>{project.name}</h1><p className="project-pitch">{project.tagline}</p><ul className="tech-tags">{project.tech.map((tech) => <li key={tech}>{tech}</li>)}</ul></header>
       <ProjectGallery project={project} locale={locale} />
       {project.disclaimer && <p className="disclaimer">{project.disclaimer}</p>}
@@ -51,7 +51,10 @@ export default async function ProjectPage({ params }: Props) {
         <section className="case-section"><h2>{t.howWorked}</h2><div><p>{project.contribution}</p><p className="workflow-note">{t.workflow}</p></div></section>
         <section className="case-section"><h2>{t.status}</h2><div><p>{project.status}</p>{project.links.length > 0 && <div className="project-links">{project.links.map((link) => <a className="button-link" key={link.url} href={link.url} target="_blank" rel="noopener noreferrer">{link.url.includes("github.com") ? t.repository : project.category === "games" ? t.play : t.live} <Arrow diagonal /></a>)}</div>}</div></section>
       </div>
-      <nav className="project-pagination" aria-label={t.allProjects}><Link href={localPath(locale, "/#work")} className="text-link">← {t.allProjects} ({projects.length})</Link><Link href={localPath(locale, `/projects/${next.slug}`)} className="next-project"><span>{t.nextProject}</span><strong>{next.name} <Arrow /></strong></Link></nav>
+      <nav className="project-pagination" aria-label={t.allProjects}>
+        <Link href={localPath(locale, "/#work")} className="text-link"><span className="arrow-box" aria-hidden="true">←</span>{t.allProjects} ({projects.length})</Link>
+        <Link href={localPath(locale, `/projects/${next.slug}`)} className="next-project"><span className="next-label">{t.nextProject}</span><strong>{next.name}</strong><span className="arrow-box"><Arrow /></span></Link>
+      </nav>
     </div>
   );
 }

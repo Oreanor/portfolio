@@ -2,20 +2,20 @@ import Image from "next/image";
 import type { Project } from "@/types/project";
 import { copy, type Locale } from "@/lib/i18n";
 
-export function ProjectPlaceholder({ project, detail = false, locale }: { project: Project; detail?: boolean; locale: Locale }) {
+export function ProjectPlaceholder({ project, detail = false, locale, number }: { project: Project; detail?: boolean; locale: Locale; number?: string }) {
   return (
     <div className={`project-placeholder tone-${project.accent}${detail ? " detail-placeholder" : ""}`}>
-      <div className="media-top"><span>{project.kind}</span><span aria-hidden="true">↗</span></div>
+      <div className="media-top">{number && <span className="preview-number" aria-hidden="true">{number}</span>}<span>{project.kind}</span></div>
       <div className="placeholder-motif" aria-hidden="true">{project.motif}</div>
-      <div className="media-bottom"><span className="placeholder-label">{copy[locale].placeholder}</span><span aria-hidden="true">＋</span></div>
+      <div className="media-bottom"><span className="placeholder-label">{copy[locale].placeholder}</span></div>
     </div>
   );
 }
 
-export function ProjectCover({ project, locale }: { project: Project; locale: Locale }) {
+export function ProjectCover({ project, locale, number }: { project: Project; locale: Locale; number: string }) {
   const cover = project.media.find((media) => media.type === "image");
-  if (!cover || cover.type !== "image") return <ProjectPlaceholder project={project} locale={locale} />;
-  return <div className="project-cover"><Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1279px) 46vw, 590px" /></div>;
+  if (!cover || cover.type !== "image") return <ProjectPlaceholder project={project} locale={locale} number={number} />;
+  return <div className="project-cover"><Image src={cover.src} alt={cover.alt} width={cover.width} height={cover.height} sizes="(max-width: 767px) calc(100vw - 40px), (max-width: 1279px) 46vw, 590px" /><span className="preview-number" aria-hidden="true">{number}</span></div>;
 }
 
 export function ProjectGallery({ project, locale }: { project: Project; locale: Locale }) {

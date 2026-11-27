@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { ViewTransition } from "react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { profile, siteUrl } from "@/content/profile";
 import { copy, locales, isLocale, languageTags } from "@/lib/i18n";
+import { restoreTheme } from "@/lib/theme";
 import { notFound } from "next/navigation";
 import "../globals.css";
 
@@ -28,11 +28,12 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   return (
-    <html lang={languageTags[locale]}>
+    <html lang={languageTags[locale]} suppressHydrationWarning>
+      <head><script dangerouslySetInnerHTML={{ __html: restoreTheme }} /></head>
       <body>
         <a href="#main" className="skip-link">{copy[locale].skip}</a>
         <Header locale={locale} />
-        <ViewTransition default="page-fade"><main id="main">{children}</main></ViewTransition>
+        <main id="main">{children}</main>
         <Footer />
       </body>
     </html>
