@@ -15,16 +15,16 @@
 | Проект / папка в public/projects | Что показать | Ссылки |
 | --- | --- | --- |
 | Kludge Code / `kludge-code` | Чат с контекстом; выбор элемента предпросмотра; восстановление snapshot | GitHub подтверждён: `https://github.com/Oreanor/kludge`; при наличии — Marketplace/VSIX |
-| Presenter / `presenter` | Общее окно со слайдами и субтитрами; языковые версии; стенограмма | Нужен публичный URL или репозиторий/статическая сборка |
-| Lesson Player / `lesson-player` | Библиотека уроков; перевод речи; переключение языковых PDF | Нужна ссылка на доступную сборку или репозиторий |
-| Your Family Genealogy / `family-genealogy` | Дерево; книжный разворот; фото с областями, только разрешённые данные | Демо подтверждено: `https://genealogy-phi.vercel.app/`; репозиторий — по желанию |
-| HWDB / `hwdb` | Поиск; варианты модели; личная коллекция | Демо подтверждено: `https://hwdb-beryl.vercel.app/`; репозиторий — по желанию |
+| Presenter / `presenter` | Общее окно со слайдами и субтитрами; языковые версии; стенограмма | Репозиторий: `https://github.com/Oreanor/ai_present`; публичного демо нет — субтитры работают на собственном ключе Gemini |
+| Lesson Player / `lesson-player` | Библиотека уроков; перевод речи; переключение языковых PDF | Репозиторий: `https://github.com/Oreanor/riussian_lessons/tree/master/player`; локальный инструмент, демо не нужно |
+| Your Family Genealogy / `family-genealogy` | Дерево; книжный разворот; фото с областями, только разрешённые данные | Демо на своём сервере: `https://homeserver.tailfab33d.ts.net/genealogy` (Vercel-копия `https://genealogy-phi.vercel.app/` больше не используется); репозиторий — по желанию |
+| HWDB / `hwdb` | Поиск; варианты модели; личная коллекция | Демо: `https://hwdb-beryl.vercel.app/` — остаётся на Vercel (вход через Google + Supabase); картинки уже отдаются с нашего сервера `/hwdb`; репозиторий — по желанию |
 | Star Elite / `star-elite` | Полёт/бой; вид через портал; изменение масштаба | Демо подтверждено: `https://homeserver.tailfab33d.ts.net/star_elite/`; при наличии — desktop/repository |
-| Skladron / `skladron` | Склад и зоны обороны; налёт с огнём; разведка или повтор | Нужна публичная ссылка |
-| Maeth / `maeth` | Драфт; дуэль; разговор с фигурой | Нужна публичная ссылка |
-| Middle-earth / `middle-earth` | Путь; отряд/ресурсы; бой или хроника | Нужна публичная ссылка; отдельно проверить права на показ карт и иллюстраций |
-| Two Towers / `two-towers` | Подкрепления; территория и форты; 2D/3D | Нужна публичная ссылка |
-| City Rider / `city-rider` | Поездка по реальному городу; миссия/гонка; гараж или спецтранспорт | Нужен актуальный публичный URL; не временный адрес туннеля |
+| Skladron / `skladron` | Склад и зоны обороны; налёт с огнём; разведка или повтор | Свой сервер: `https://homeserver.tailfab33d.ts.net/skladron` (вход через Google) |
+| Maeth / `maeth` | Драфт; дуэль; разговор с фигурой | Свой сервер: `https://homeserver.tailfab33d.ts.net/maeth/` |
+| Middle-earth / `middle-earth` | Путь; отряд/ресурсы; бой или хроника | Свой сервер: `https://homeserver.tailfab33d.ts.net/lotr/`; отдельно проверить права на показ карт и иллюстраций |
+| Two Towers / `two-towers` | Подкрепления; территория и форты; 2D/3D | Свой сервер: `https://homeserver.tailfab33d.ts.net/two-towers` |
+| City Rider / `city-rider` | Поездка по реальному городу; миссия/гонка; гараж или спецтранспорт | Свой сервер: `https://homeserver.tailfab33d.ts.net/cityrider` |
 
 Известные четыре проектные ссылки и профиль GitHub проверены HTTP GET: 200, 16 ноября 2026. Это проверка доступности страницы, не полная функциональная проверка демо.
 
